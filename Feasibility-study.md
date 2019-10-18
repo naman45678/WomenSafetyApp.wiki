@@ -173,5 +173,17 @@ The client interacts with the developer team so that client can make them unders
 The explanation of the above architecture is as follows:
 System architecture of proposed method consists of mainly two tasks. In below architecture, we have a user with his/her smartphone by which user set GPS on, then the current location of user fetches. The next module is QR scanning where user can simply scan the QR code which will be placed inside the vehicle from that scanning the vehicle details will be extracted. These all processing does not required any Internet connection. After this, now user will send an offline message to any of the contact in his/her list.  
 
-![Screenshot (37)](https://user-images.githubusercontent.com/54641886/67067049-83c8b980-f192-11e9-9f1b-1ac3ef802c09.png)
-**Figure**
+![Screenshot (37)](https://user-images.githubusercontent.com/54641886/67067049-83c8b980-f192-11e9-9f1b-1ac3ef802c09.png)  
+Methodology
+
+# Modular Description
+A module description provides detailed information about the module and its supported components, which is accessible in different manners.
+
+## User Permission
+This is where users gives the permission to the app to access all the contacts and media. Here user can selects the contacts and emergency templates to whom user wants to send the message. If user has already registered he/she can direct send the message by clicking just the single button.
+
+##  GPS
+Through GPS, the current address of the user will be fetched if connected to network.
+
+##  Messaging
+The current location is fetched then the content of both will be converted into text format so that message can be send to any of the contacts depending on the user.
