@@ -174,9 +174,10 @@ The explanation of the above architecture is as follows:
 System architecture of proposed method consists of mainly two tasks. In below architecture, we have a user with his/her smartphone by which user set GPS on, then the current location of user fetches. The next module is QR scanning where user can simply scan the QR code which will be placed inside the vehicle from that scanning the vehicle details will be extracted. These all processing does not required any Internet connection. After this, now user will send an offline message to any of the contact in his/her list.  
 
 ![Screenshot (37)](https://user-images.githubusercontent.com/54641886/67067049-83c8b980-f192-11e9-9f1b-1ac3ef802c09.png)  
-Methodology
 
-# Modular Description
+# Methodology
+
+## Modular Description
 A module description provides detailed information about the module and its supported components, which is accessible in different manners.
 
 ## User Permission
