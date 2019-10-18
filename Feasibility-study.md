@@ -111,7 +111,7 @@ This app will need continuous access to Internet for tracking location. If the v
 ##  How we overcome Those problem in Project
 By providing SMS feature without internet and making app more feasible to use. As a part of literature survey, it is investigated some applications of safety that already exist in market. The aim is to observe how these applications work and to see how they can be improved and how are they different.  
 
-![Literature Review](C:\Users\Abhi\Pictures\Screenshots\Literature Riview.png)
+![Literature Riview](https://user-images.githubusercontent.com/54641886/67066362-dbb1f100-f18f-11e9-9716-71e88a1dc01d.png)
 
 # Technological Review
 
