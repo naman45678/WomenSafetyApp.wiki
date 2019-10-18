@@ -127,8 +127,6 @@ MySQL is one of the best RDBMS, we use it for developing web-based software appl
 
 # Requirement Analysis	
 
-## Platform Requirement:
-
 ## Supportive Operating Systems:
 The supported Operating Systems for client include:
 i. Windows
