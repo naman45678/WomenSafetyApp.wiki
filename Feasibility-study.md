@@ -109,4 +109,68 @@ The key features is that it requires details such as email address and password 
 This app will need continuous access to Internet for tracking location. If the victim is in danger it is not possible to touch the button to give alert.
 
 ##  How we overcome Those problem in Project
-By providing SMS feature without internet and making app more feasible to use. As a part of literature survey, it is investigated some applications of safety that already exist in market. The aim is to observe how these applications work and to see how they can be improved and how are they different.
+By providing SMS feature without internet and making app more feasible to use. As a part of literature survey, it is investigated some applications of safety that already exist in market. The aim is to observe how these applications work and to see how they can be improved and how are they different.  
+
+![Literature Review](C:\Users\Abhi\Pictures\Screenshots\Literature Riview.png)
+
+# Technological Review
+
+## Java
+ We used Java to develop the app as it manages to fuse the powerful features of the classic C and C++ programming languages, while also managing to eliminate many of the drawbacks of the two. Not only is Java easy to learn and understand, it’s also structured to be platform-independent and secure. It is intended to let application developers "write once, run anywhere"(WORA), meaning that compiled Java code can run on all platforms that support Java without the need for recompilation.
+
+## XML
+XML is used for layout designing. All the UI and layout in the app is designed using XML. XML helps to design the app, how it will look, how components like buttons, text view, etc. will be placed and their styling.
+
+## MySQL
+MySQL is one of the best RDBMS, we use it for developing web-based software applications. It handles a large subset of the functionality of the most expensive and powerful database packages. MySQL is very friendly to PHP, and it is the most appreciated language for web development.
+
+
+# Requirement Analysis	
+
+## Platform Requirement:
+
+## Supportive Operating Systems:
+The supported Operating Systems for client include:
+i. Windows
+ii. Linux
+Windows and Linux are two of the operating systems that will support comparative applications. Windows is a metafamily of graphical operating systems developed consists of several families of operating systems. The project is developed on Windows but also compatible with Linux too.
+
+## Software Requirement:
+
+### Front End Software Requirement
+1. Smart Phone
+1.1 RAM: 1GB minimum or more
+1.2	Android version. Jelly Bean or Above
+
+
+### Back End Software Requirement
+
+1. MySQL
+
+## Hardware Requirement:
+
+### Hardware Required for Implementation
+1. Device with GPS support
+3. Device with Text messaging support
+
+###  Hardware Requirement for Deployment
+RAM: 4GB minimum or more
+Processor: Intel i3 minimum or more
+Disk Space: 500 MB for Android Studio, atleast 1GB for Android SDK
+
+
+## Feasibility Study
+With respect to time, gives quick response and does not lag. It doesn't require any implementation cost, only for the purpose of sticking QR code required money and it doesn't cost much.
+
+
+
+# System Design and Architecture
+
+## Design Approach
+Design is the first step in the development phase for any techniques and principles for the purpose of defining a device, a process or system in sufficient detail to permit its physical realization. Once the software requirements have been analyzed and specified the software design involves the technical activities design, coding, implementation and testing that are required to build and verify the software. The design activities are of main importance in this phase, because in this activity decision ultimately affecting the success of the software implementation and its ease of maintenance are made. These decision have the final bearing upon reliability and maintainability of the system. Design is the only way to accurately translate the customer requirements into finished software or a system. Design is the place where quality is fostered in development. Software design is a process through which requirements are translated into a representation of software.
+
+## System Architecture
+Every software has a model. Before the implementation of the software, architecture is drawn in the form of any model or any diagram. So it become quite easier to understand the flow of the software and it also help in the easier implementation of the software.
+The client interacts with the developer team so that client can make them understand that what kind of software he wants. According to his idea the developer team makes diagram so that it can become easy for the both of the parties. If any changes are to be made, then the client could also ask the developer to make the required changes.
+The explanation of the above architecture is as follows:
+System architecture of proposed method consists of mainly two tasks. In below architecture, we have a user with his/her smartphone by which user set GPS on, then the current location of user fetches. The next module is QR scanning where user can simply scan the QR code which will be placed inside the vehicle from that scanning the vehicle details will be extracted. These all processing does not required any Internet connection. After this, now user will send an offline message to any of the contact in his/her list. 
